@@ -35,7 +35,7 @@ export function Footer() {
     { label: "Levels & Badges", href: "#progression-path" },
     { label: "Help Center", href: "#help-center" },
     { label: "Contact", href: "#contact-details" },
-    { label: "Download APK", href: "#" },
+    { label: "Download APK", href: "https://play.google.com/store/apps/details?id=com.scrapdigapp" },
     { label: "Privacy Policy", href: "#" },
     { label: "Refund & Cancellation", href: "#" },
     { label: "Account Deletion", href: "#" },

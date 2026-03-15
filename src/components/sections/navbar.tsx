@@ -31,7 +31,7 @@ export function Navbar() {
         className={cn(
           "w-full max-w-[1200px] flex items-center justify-between px-6 py-3 rounded-full transition-all duration-700",
           scrolled
-            ? "bg-emerald-50/80 dark:bg-emerald-950/90 backdrop-blur-2xl border border-emerald-200/50 dark:border-emerald-500/20 shadow-[0_10px_40px_rgba(16,185,129,0.12),0_4px_12px_rgba(0,0,0,0.03)] dark:shadow-black/50 ring-1 ring-emerald-500/5 dark:ring-emerald-400/10"
+            ? "dark:bg-emerald-950/90 backdrop-blur-2xl border border-emerald-200/50 dark:border-emerald-500/20 shadow-[0_10px_40px_rgba(16,185,129,0.12),0_4px_12px_rgba(0,0,0,0.03)] dark:shadow-black/50 ring-1 ring-emerald-500/5 dark:ring-emerald-400/10"
             : "bg-transparent border border-transparent"
         )}
       >
@@ -114,14 +114,21 @@ export function Navbar() {
                   {link.name}
                 </motion.a>
               ))}
-              <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
-                <Button
-                  size="lg"
-                  className="bg-brand hover:bg-brand-hover text-white rounded-full mt-4 flex items-center justify-center gap-2 w-full shadow-lg shadow-brand/20 border border-white/10"
+                <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
+                <a 
+                  href="https://play.google.com/store/apps/details?id=com.scrapdigapp" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="w-full"
                 >
-                  <Smartphone className="w-5 h-5" />
-                  Download App
-                </Button>
+                  <Button
+                    size="lg"
+                    className="bg-brand hover:bg-brand-hover text-white rounded-full mt-4 flex items-center justify-center gap-2 w-full shadow-lg shadow-brand/20 border border-white/10"
+                  >
+                    <Smartphone className="w-5 h-5" />
+                    Download App
+                  </Button>
+                </a>
               </motion.div>
             </div>
           </motion.div>

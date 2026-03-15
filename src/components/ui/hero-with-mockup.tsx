@@ -166,12 +166,18 @@ export function HeroWithMockup({
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
             >
-              <ShimmerButton background="var(--color-brand)" className="text-white">
-                <span className="flex items-center gap-2 whitespace-pre-wrap text-center text-sm font-medium leading-none tracking-tight text-white lg:text-lg">
-                  <Smartphone className="w-5 h-5 text-white" />
-                  Download APK
-                </span>
-              </ShimmerButton>
+              <a 
+                href="https://play.google.com/store/apps/details?id=com.scrapdigapp" 
+                target="_blank" 
+                rel="noopener noreferrer"
+              >
+                <ShimmerButton background="var(--color-brand)" className="text-white">
+                  <span className="flex items-center gap-2 whitespace-pre-wrap text-center text-sm font-medium leading-none tracking-tight text-white lg:text-lg">
+                    <Smartphone className="w-5 h-5 text-white" />
+                    Download APK
+                  </span>
+                </ShimmerButton>
+              </a>
             </motion.div>
           </motion.div>
 
