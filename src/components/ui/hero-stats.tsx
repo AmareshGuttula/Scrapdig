@@ -135,7 +135,7 @@ function StatCard({ stat, index, startAnimating }: StatCardProps) {
       aria-label={stat.ariaLabel}
       className={cn(
         "group relative flex flex-col items-center justify-center text-center",
-        "w-36 h-36 md:w-40 md:h-40 lg:w-44 lg:h-44 rounded-[20px] p-5 lg:p-6",
+        "w-full max-w-[160px] h-36 md:w-40 md:h-40 lg:w-44 lg:h-44 rounded-[20px] p-4 lg:p-6",
         // Glassmorphism baseline - minimalist shadow in light mode
         "bg-white/90 dark:bg-[rgba(255,255,255,0.03)] border border-emerald-500/10 dark:border-white/5 backdrop-blur-xl",
         "shadow-none !shadow-none dark:shadow-[0_8px_24px_rgba(0,0,0,0.35)]",
