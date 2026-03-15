@@ -16,7 +16,7 @@ export function BlurText({ text, className, textClassName, delay = 0, letterDela
   let totalCharacterCount = 0;
 
   return (
-    <span className={cn("inline-flex flex-wrap", className)}>
+    <span className={cn("inline-flex flex-wrap justify-center", className)}>
       {words.map((word, wordIndex) => {
         const wordNode = (
           <span key={wordIndex} className="inline-block whitespace-nowrap">

@@ -93,7 +93,7 @@ export function HeroStats({ alignment = 'center', className, animate = true }: H
     <div 
       ref={containerRef}
       className={cn(
-        "w-full grid grid-cols-1 md:grid-cols-2 lg:flex lg:flex-row gap-4 md:gap-6 lg:gap-8",
+        "w-full grid grid-cols-2 lg:flex lg:flex-row gap-4 md:gap-6 lg:gap-8",
         alignmentClasses[alignment],
         className
       )}

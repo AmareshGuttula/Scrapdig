@@ -117,7 +117,7 @@ export function HeroWithMockup({
               "max-w-[600px]",
               "text-base sm:text-lg md:text-xl",
               "text-muted-foreground/90",
-              "font-medium leading-relaxed",
+              "font-medium leading-relaxed text-center",
             )}
           >
             {description}
