@@ -1,65 +1,71 @@
-import Image from "next/image";
+import { HeroWithMockup } from "@/components/ui/hero-with-mockup"
+import { BlurText } from "@/components/ui/blur-text"
+import { Navbar } from "@/components/sections/navbar"
+import { WhyChoose } from "@/components/sections/why-choose"
+import { HowItWorks } from "@/components/sections/how-it-works"
+import { ProgressionPath } from "@/components/sections/progression-path"
+import { HelpCenter } from "@/components/sections/help-center"
+import { ContactCTA } from "@/components/sections/contact-cta"
+import { ContactDetails } from "@/components/sections/contact-details"
+import { Footer } from "@/components/sections/footer"
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <>
+      <Navbar />
+      <main className="pt-16">
+        <div id="hero">
+          <HeroWithMockup
+            title={(
+              <>
+                <BlurText text="Transform Waste into" letterDelay={0.03} />
+                <BlurText 
+                  text="Wealth & Impact" 
+                  delay={0.6} 
+                  letterDelay={0.03} 
+                  textClassName="text-gradient-highlight px-[0.05em]"
+                />
+              </>
+            )}
+            description={(
+              <BlurText text="Join ScrapDig and earn coins while saving the planet." delay={1.1} letterDelay={0.02} />
+            )}
+            primaryCta={{
+              text: "Start Recycling",
+              href: "#get-started",
+            }}
+            secondaryCta={{
+              text: "View Our Impact",
+              href: "#impact",
+            }}
+          />
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+
+        <div id="why-choose">
+          <WhyChoose />
+        </div>
+        
+        <div id="how-it-works">
+          <HowItWorks />
+        </div>
+
+        <div id="progression-path">
+          <ProgressionPath />
+        </div>
+
+        <div id="help-center">
+          <HelpCenter />
+        </div>
+
+        <div id="contact-cta">
+          <ContactCTA />
+        </div>
+
+        <div id="contact-details">
+          <ContactDetails />
         </div>
       </main>
-    </div>
-  );
+      <Footer />
+    </>
+  )
 }
