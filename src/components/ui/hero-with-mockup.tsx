@@ -152,8 +152,8 @@ export function HeroWithMockup({
                 visible: { opacity: 1, y: 0, scale: 1, transition: { duration: 0.5, ease: [0.25, 0.4, 0.25, 1] } },
               }}
             >
-              <ShimmerButton background="var(--color-background-end)" className="text-brand !text-brand dark:!text-black">
-                <span className="whitespace-pre-wrap text-center text-sm font-medium leading-none tracking-tight text-black dark:text-black lg:text-lg">
+              <ShimmerButton background="var(--color-background-end)" className="text-brand !text-black dark:!text-white">
+                <span className="whitespace-pre-wrap text-center text-sm font-medium leading-none tracking-tight text-black dark:text-white lg:text-lg">
                   See How It Works ↓
                 </span>
               </ShimmerButton>
